@@ -1,0 +1,6 @@
+{
+  "name": "Chuyên Gia Sinh Học Điện Từ - Phạm Kim Ngân",
+  "description": "Trung tâm tư vấn, chẩn đoán năng lượng kinh lạc & chăm sóc sức khỏe bằng công nghệ máy sinh học điện từ cao cấp cùng Chuyên gia Phạm Kim Ngân.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
